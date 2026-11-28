@@ -42,4 +42,4 @@ Sì, ogni email ha le istruzioni per iPhone e per Android. Su Android le voci de
 
 ### Riceverò anche altre email?
 
-No. Dopo la settima mossa arriva un'ultima email di saluto, e poi basta. Se vorrai continuare a leggermi ti dirò dove trovarmi, ma sarai tu a scegliere. In ogni email c'è il link per cancellarti.
+Sì, ma dopo. Finita la sfida ti arriva la newsletter Se Apri il Cuore, una lettera quando pubblico un articolo nuovo; se non la vuoi, ti cancelli con un clic dal link in fondo a ogni email.
