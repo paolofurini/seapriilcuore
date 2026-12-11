@@ -10,7 +10,7 @@ sitemap: false
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="googlebot" content="noindex, nofollow">
-  <meta name="theme-color" content="#F4EEE3">
+  <meta name="theme-color" content="#FFFFFF">
   <title>Forse non ci siamo incontrati per caso</title>
   <meta name="description" content="Un piccolo dono da chi hai incontrato oggi.">
   <meta property="og:title" content="Forse non ci siamo incontrati per caso">
@@ -23,14 +23,17 @@ sitemap: false
     @font-face { font-family: "Instrument Sans"; src: url("/assets/fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
 
     :root {
-      --carta: #F4EEE3;
-      --carta-chiara: #FBF8F2;
-      --inchiostro: #1E3A5F;
-      --inchiostro-tenue: #4A5F7D;
-      --linea: #D9CFBE;
-      --ambra: #C98A2E;
-      --ambra-luce: #F2C66D;
-      --notte: #1A2A4A;
+      /* colori ufficiali da dhyana.it */
+      --bianco: #FFFFFF;
+      --carta: #FFFFFF;
+      --carta-chiara: #F9FAFD;
+      --inchiostro: #324A6D;
+      --inchiostro-tenue: #56688A;
+      --linea: #E1E5EE;
+      --ambra: #6B1F7B;
+      --ambra-luce: #E9CE73;
+      --viola-scuro: #4F175B;
+      --notte: #1C244B;
       --serif: "Newsreader", Georgia, serif;
       --sans: "Instrument Sans", system-ui, sans-serif;
     }
@@ -42,24 +45,38 @@ sitemap: false
       caret-color: var(--ambra);
     }
     ::selection { background: var(--ambra-luce); color: var(--notte); }
-    a { color: var(--inchiostro); text-decoration-color: var(--ambra); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+    a { color: var(--notte); text-decoration-color: var(--ambra); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
     a:hover { text-decoration-thickness: 2px; }
     :focus-visible { outline: 2px solid var(--ambra); outline-offset: 3px; border-radius: 4px; }
 
     .anteprima {
-      background: var(--notte); color: var(--carta);
+      background: var(--notte); color: #fff;
       font-size: 0.8125rem; text-align: center; padding: 0.5rem 1rem; letter-spacing: 0.01em;
     }
 
     .colonna { width: min(100% - 2.5rem, 36rem); margin-inline: auto; }
 
+
+    /* Loghi */
+    .loghi { padding: 1.75rem 0 0.5rem; text-align: center; }
+    .loghi .scuola img { height: 74px; width: auto; display: inline-block; }
+    .loghi ul { list-style: none; margin: 1.25rem auto 0; padding: 1rem 0 0; border-top: 1px solid var(--linea);
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.9rem 1.6rem; max-width: 40rem; }
+    .loghi li img { display: block; height: 40px; width: auto; }
+    .loghi li img.quadrato { height: 50px; }
+    @media (min-width: 52rem) {
+      .loghi .scuola img { height: 92px; }
+      .loghi li img { height: 48px; }
+      .loghi li img.quadrato { height: 60px; }
+    }
+
     /* Apertura */
-    .apertura { padding: 2.5rem 0 3rem; }
-    .incontro { display: block; width: 100%; max-width: 22rem; height: auto; margin: 0 auto 1.75rem; overflow: visible; }
+    .apertura { padding: 1.75rem 0 3rem; }
+    .incontro { display: block; width: 100%; max-width: 17rem; height: auto; margin: 0 auto 1.75rem; overflow: visible; }
     .incontro path { fill: none; stroke: var(--inchiostro); stroke-width: 1.25; stroke-linecap: round; stroke-dasharray: 260; stroke-dashoffset: 260; animation: traccia 2.4s cubic-bezier(.16,1,.3,1) forwards; }
     .incontro path + path { animation-delay: .15s; }
     .incontro .luce { fill: var(--ambra-luce); opacity: 0; transform-origin: 200px 34px; animation: accendi 1.6s 1.6s cubic-bezier(.16,1,.3,1) forwards; }
-    .incontro .punto { fill: var(--ambra); opacity: 0; animation: accendi .8s 1.5s ease-out forwards; }
+    .incontro .punto { fill: #C9A43E; opacity: 0; animation: accendi .8s 1.5s ease-out forwards; }
     @keyframes traccia { to { stroke-dashoffset: 0; } }
     @keyframes accendi { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
     @media (prefers-reduced-motion: reduce) {
@@ -73,11 +90,11 @@ sitemap: false
     .dono em { font-family: var(--serif); font-size: 1.08em; }
 
     /* Modulo */
-    .modulo { background: var(--carta-chiara); border: 1px solid var(--linea); border-radius: 14px; padding: 1.25rem; box-shadow: 0 10px 30px -18px rgba(26,42,74,.35); }
+    .modulo { background: var(--carta-chiara); border: 1px solid var(--linea); border-radius: 14px; padding: 1.25rem; box-shadow: 0 12px 32px -20px rgba(28,36,75,.4); }
     .campo label { display: block; font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.4rem; }
     .campo input {
       width: 100%; font: inherit; color: var(--notte); background: #fff;
-      border: 1px solid #B9AE9B; border-radius: 10px; padding: 0.85rem 0.95rem; min-height: 3rem;
+      border: 1px solid #B8C0D0; border-radius: 10px; padding: 0.85rem 0.95rem; min-height: 3rem;
     }
     .campo input::placeholder { color: #7A8597; }
     .campo input:focus { outline: 2px solid var(--ambra); outline-offset: 1px; border-color: var(--ambra); }
@@ -97,11 +114,11 @@ sitemap: false
 
     .voci { display: grid; gap: 0.35rem; }
     .voce { position: relative; display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.65rem; align-items: start; padding: 0.6rem 0.65rem; border-radius: 10px; cursor: pointer; transition: background .2s; }
-    .voce:hover { background: #F1E9DA; }
+    .voce:hover { background: #F2F4F9; }
     .voce input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-    .stella { width: 1.4rem; height: 1.4rem; margin-top: 0.1rem; border-radius: 50%; border: 1.5px solid #8C99AD; display: grid; place-items: center; transition: border-color .2s, background .2s, box-shadow .3s; }
+    .stella { width: 1.4rem; height: 1.4rem; margin-top: 0.1rem; border-radius: 50%; border: 1.5px solid #8F9BB3; display: grid; place-items: center; transition: border-color .2s, background .2s, box-shadow .3s; }
     .stella::after { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--ambra); transform: scale(0); transition: transform .3s cubic-bezier(.16,1,.3,1); }
-    .voce input:checked + .stella { border-color: var(--ambra); background: #FFF6E2; box-shadow: 0 0 0 4px rgba(242,198,109,.35); }
+    .voce input:checked + .stella { border-color: var(--ambra); background: #FBF6E4; box-shadow: 0 0 0 4px rgba(233,206,115,.45); }
     .voce input:checked + .stella::after { transform: scale(1); }
     .voce input:focus-visible + .stella { outline: 2px solid var(--ambra); outline-offset: 3px; }
     .voce strong { display: block; font-weight: 600; line-height: 1.3; }
@@ -110,16 +127,16 @@ sitemap: false
     .luoghi { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .luogo { position: relative; }
     .luogo input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-    .luogo span { display: inline-block; padding: 0.55rem 1rem; min-height: 2.75rem; line-height: 1.6; border: 1px solid #B9AE9B; border-radius: 999px; cursor: pointer; transition: background .2s, border-color .2s; }
-    .luogo input:checked + span { background: var(--notte); border-color: var(--notte); color: var(--carta); }
+    .luogo span { display: inline-block; padding: 0.55rem 1rem; min-height: 2.75rem; line-height: 1.6; border: 1px solid #B8C0D0; border-radius: 999px; cursor: pointer; transition: background .2s, border-color .2s; }
+    .luogo input:checked + span { background: var(--notte); border-color: var(--notte); color: #fff; }
     .luogo input:focus-visible + span { outline: 2px solid var(--ambra); outline-offset: 3px; }
 
     .invia {
       display: block; width: 100%; margin-top: 1rem; min-height: 3.25rem;
-      font: 600 1.0625rem var(--sans); color: var(--carta); background: var(--notte);
+      font: 600 1.0625rem var(--sans); color: #fff; background: var(--ambra);
       border: 0; border-radius: 10px; cursor: pointer; transition: background .2s, transform .1s;
     }
-    .invia:hover { background: #24395F; }
+    .invia:hover { background: var(--viola-scuro); }
     .invia:active { transform: translateY(1px); }
     .nota { font-size: 0.875rem; color: var(--inchiostro-tenue); margin: 0.75rem 0 0; text-align: center; }
     .esito { margin: 0.75rem 0 0; font-size: 0.9375rem; text-align: center; color: var(--notte); }
@@ -142,10 +159,10 @@ sitemap: false
 
     .torna { display: inline-block; margin-top: 0.5rem; font-weight: 600; }
 
-    footer { background: var(--notte); color: #E7DFD0; padding: 2.5rem 0 3rem; margin-top: 1rem; text-align: center; }
-    footer .firma { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--carta); margin: 0 0 1rem; }
+    footer { background: var(--notte); color: #DDE2EE; padding: 2.5rem 0 3rem; margin-top: 1rem; text-align: center; }
+    footer .firma { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: #fff; margin: 0 0 1rem; }
     footer p { margin: 0 0 0.5rem; font-size: 0.875rem; }
-    footer a { color: #E7DFD0; }
+    footer a { color: #DDE2EE; }
 
     @media (min-width: 52rem) {
       .apertura { padding-top: 4rem; }
@@ -156,6 +173,17 @@ sitemap: false
 </head>
 <body>
   <div class="anteprima" role="note">Anteprima riservata: testi e modulo ancora in lavorazione</div>
+
+  <div class="loghi colonna" role="group" aria-label="Le nostre realtà">
+    <a class="scuola" href="https://www.lospettacolodellacoscienza.it" target="_blank" rel="noopener"><img src="https://dhyana.it/wp-content/uploads/2023/10/Logo-Lo-Spettacolo-della-Coscienza-600x226.png" alt="Lo Spettacolo della Coscienza" width="600" height="226"></a>
+    <ul>
+      <li><a href="https://www.dhyana.it" target="_blank" rel="noopener"><img src="https://dhyana.it/wp-content/uploads/2023/10/cropped-DhyanaAPS_Logo-orizzontale-positivo-1.png" alt="Associazione Dhyana APS" width="1656" height="768"></a></li>
+      <li><a href="https://www.dhyanalombardia.it" target="_blank" rel="noopener"><img src="https://dhyana.it/wp-content/uploads/2024/04/Dhyana-Lombardia_Logo-positivo-600x278.png" alt="Associazione Dhyana Lombardia APS" width="600" height="278"></a></li>
+      <li><img src="https://dhyana.it/wp-content/uploads/2023/10/logo-TeN-600x185.png" alt="Terra Nuova Dhyana" width="600" height="185"></li>
+      <li><a href="https://www.accademiapeac.it" target="_blank" rel="noopener"><img class="quadrato" src="https://dhyana.it/wp-content/uploads/2023/10/Copia-di-01-Acc-PEAC-APS.ai_-300x300.png" alt="Accademia PEAC APS" width="300" height="300"></a></li>
+      <li><img class="quadrato" src="https://dhyana.it/wp-content/uploads/2023/10/09-Logo-IFdT-APS-300x291.png" alt="Associazione Il Filo dalla Torre APS" width="300" height="291"></li>
+    </ul>
+  </div>
 
   <main>
     <header class="apertura colonna" id="dono">
