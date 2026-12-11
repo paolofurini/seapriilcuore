@@ -58,20 +58,20 @@ sitemap: false
 
 
     /* Loghi */
-    .loghi { padding: 1.75rem 0 0.5rem; text-align: center; }
+    .loghi { width: min(100% - 2rem, 52rem); margin-inline: auto; padding: 1.75rem 0 0.25rem; text-align: center; }
     .loghi .scuola img { height: 74px; width: auto; display: inline-block; }
     .loghi ul { list-style: none; margin: 1.25rem auto 0; padding: 1rem 0 0; border-top: 1px solid var(--linea);
-      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.9rem 1.6rem; max-width: 40rem; }
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.9rem 1.4rem; }
     .loghi li img { display: block; height: 40px; width: auto; }
     .loghi li img.quadrato { height: 50px; }
     @media (min-width: 52rem) {
       .loghi .scuola img { height: 92px; }
-      .loghi li img { height: 48px; }
-      .loghi li img.quadrato { height: 60px; }
+      .loghi li img { height: 58px; }
+      .loghi li img.quadrato { height: 70px; }
     }
 
     /* Apertura */
-    .apertura { padding: 1.75rem 0 3rem; }
+    .apertura { padding: 1.25rem 0 3rem; }
     .incontro { display: block; width: 100%; max-width: 17rem; height: auto; margin: 0 auto 1.75rem; overflow: visible; }
     .incontro path { fill: none; stroke: var(--inchiostro); stroke-width: 1.25; stroke-linecap: round; stroke-dasharray: 260; stroke-dashoffset: 260; animation: traccia 2.4s cubic-bezier(.16,1,.3,1) forwards; }
     .incontro path + path { animation-delay: .15s; }
@@ -165,7 +165,7 @@ sitemap: false
     footer a { color: #DDE2EE; }
 
     @media (min-width: 52rem) {
-      .apertura { padding-top: 4rem; }
+      .apertura { padding-top: 2rem; }
       .modulo { padding: 1.75rem; }
       .voci { grid-template-columns: 1fr 1fr; column-gap: 0.75rem; }
     }
@@ -174,7 +174,7 @@ sitemap: false
 <body>
   <div class="anteprima" role="note">Anteprima riservata: testi e modulo ancora in lavorazione</div>
 
-  <div class="loghi colonna" role="group" aria-label="Le nostre realtà">
+  <div class="loghi" role="group" aria-label="Le nostre realtà">
     <a class="scuola" href="https://www.lospettacolodellacoscienza.it" target="_blank" rel="noopener"><img src="https://dhyana.it/wp-content/uploads/2023/10/Logo-Lo-Spettacolo-della-Coscienza-600x226.png" alt="Lo Spettacolo della Coscienza" width="600" height="226"></a>
     <ul>
       <li><a href="https://www.dhyana.it" target="_blank" rel="noopener"><img src="https://dhyana.it/wp-content/uploads/2023/10/cropped-DhyanaAPS_Logo-orizzontale-positivo-1.png" alt="Associazione Dhyana APS" width="1656" height="768"></a></li>
