@@ -42,3 +42,8 @@
 - Mittente: paolo@seapriilcuore.it
 - Interruttore spento (live: false): invio solo di prova a Paolo, nessuna email agli iscritti.
 - Salto _posts/2026-11-25-la-posta-che-non-comanda-piu.md: newsletter disattivata o articolo vecchio
+
+## 2026-12-15 08:05 UTC · send
+- Mittente: paolo@seapriilcuore.it
+- Interruttore spento (live: false): invio solo di prova a Paolo, nessuna email agli iscritti.
+- Prova di 'Phubbing: a Natale guarda chi hai di fronte' inviata solo a Paolo: ok
