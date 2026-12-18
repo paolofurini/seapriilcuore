@@ -5,8 +5,8 @@ tema: "Digital Feng Shui"
 cover: /assets/img/blog/phubbing-natale-cover
 cover_alt: "Due mani, una più anziana e una più giovane, si tengono sopra una tavola apparecchiata accanto a una candela accesa e a una fetta di panettone; in primo piano un telefono a faccia in giù"
 image: /assets/img/blog/phubbing-natale-cover-1600.jpg
-citazione: "In verità, la chiave più sicura per i grandi conseguimenti è proprio l’attenzione rivolta alle piccole cose."
-citazione_fonte: "Maestro Morya, <cite>Cuore</cite>, 223"
+citazione: "Bisogna seminare il bene con ogni sguardo e con ogni tocco."
+citazione_fonte: "Maestro Morya, <cite>Cuore</cite>, 410"
 ---
 
 Mi capita spesso, quando sono fuori a cena la sera, di guardare i tavoli intorno e di vedere una coppia seduta uno di fronte all'altra che invece di parlarsi spippola sul telefono, ognuno chino sul suo schermo, e magari intanto si scrivono pure, a mezzo metro di distanza; lo vedo nei ragazzi, negli adolescenti, ma nelle coppie mi fa ancora più effetto, perché quelle due persone hanno scelto di passare la serata insieme e poi non si guardano più negli occhi, le mani stanno sul telefono e non si cercano sul tavolo, e ogni volta provo una tristezza grandissima.
@@ -52,8 +52,6 @@ Alla cena della Vigilia, o al pranzo di Natale, sposta il telefono di un livello
 Il telefono si accende meno se spegni le notifiche che non vengono da una persona, ed è la prima delle tre regole del [Digital Feng Shui]({{ '/digital-feng-shui/' | relative_url }}), che racconto anche in [Cos'è il Digital Feng Shui e perché il Digital Detox non basta]({{ '/blog/oltre-il-digital-detox-cose-il-digital/' | relative_url }}). E se ti chiedi perché la mano va verso quel telefono anche quando non vuoi, ne ho scritto in [Dall'altra parte dello schermo non c'è un amico]({{ '/blog/dallaltra-parte-dello-schermo-non/' | relative_url }}).
 
 Buon Natale, e guarda negli occhi chi hai di fronte.
-
-*Prima si libera lo spazio, poi si torna ad ascoltare.*
 
 ## Fonti
 
