@@ -1,7 +1,7 @@
 <div class="sib-form nl">
   <div id="sib-form-container" class="sib-form-container">
     <div id="error-message" class="sib-form-message-panel nl-msg nl-msg-err"><span class="sib-form-message-panel__inner-text">Non è stato possibile completare l'iscrizione. Controlla l'indirizzo e riprova.</span></div>
-    <div id="success-message" class="sib-form-message-panel nl-msg nl-msg-ok"><span class="sib-form-message-panel__inner-text">Grazie. Ti ho appena scritto: apri l'email e conferma l'iscrizione, e la sfida comincia.</span></div>
+    <div id="success-message" class="sib-form-message-panel nl-msg nl-msg-ok sfida-ok" role="status" tabindex="-1"><span class="sib-form-message-panel__inner-text"><strong class="sfida-ok-titolo">Ci siamo quasi: controlla la tua email</strong>Ti ho appena scritto. Apri la mail «Un clic e si comincia» e premi il pulsante per confermare: subito dopo ti arriva il benvenuto, e la mattina dopo la prima mossa. Se non la trovi, guarda tra le Promozioni o nella posta indesiderata.</span></div>
     <div id="sib-container">
       <form id="sib-form" method="POST" action="{{ site.brevo_form_sfida }}" data-type="subscription">
         <div class="sib-input sib-form-block">
@@ -49,3 +49,18 @@
   var AUTOHIDE = Boolean(0);
 </script>
 <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+<script>
+  /* Dopo l'invio: nasconde il modulo e lascia in vista solo il messaggio, grande */
+  (function () {
+    var ok = document.getElementById('success-message');
+    var box = document.getElementById('sib-container');
+    if (!ok || !box || !window.MutationObserver) return;
+    new MutationObserver(function () {
+      if (getComputedStyle(ok).display !== 'none' && box.style.display !== 'none') {
+        box.style.display = 'none';
+        ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        ok.focus({ preventScroll: true });
+      }
+    }).observe(ok, { attributes: true, attributeFilter: ['style', 'class'] });
+  })();
+</script>

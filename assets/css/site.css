@@ -468,3 +468,6 @@ a.book-row-img:hover .book-row-cover img { transform: translateY(-3px); }
 .sfida-fatti { font-family: var(--sans); font-size: var(--step--1); font-weight: 600; color: var(--ink-soft); letter-spacing: 0.01em; margin: 0 0 1.4rem; }
 .nl-input-nome { display: block; width: 100%; box-sizing: border-box; margin-bottom: 0.8rem; }
 .nl-facolt { font-weight: 400; color: var(--ink-soft); }
+.sfida-ok { padding: 1.4rem 1.5rem; font-size: 1.05rem; line-height: 1.55; border-left-width: 5px; }
+.sfida-ok-titolo { display: block; font-size: 1.35rem; line-height: 1.25; margin-bottom: 0.5rem; }
+.sfida-ok:focus { outline: none; }
