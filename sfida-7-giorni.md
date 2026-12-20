@@ -26,7 +26,7 @@ Mi chiamo Paolo Furini. Per più di trent'anni ho fatto il manager in grandi azi
 
 ### Quanto costa?
 
-Niente. Lasci la tua email, la confermi con il link che ti arriva, e la sfida comincia.
+Niente. Lasci la tua email e la sfida comincia: subito ti arriva il benvenuto.
 
 ### Quanto tempo mi serve?
 
@@ -34,7 +34,7 @@ Pochi minuti al giorno: quasi tutte le mosse si fanno nelle impostazioni del tel
 
 ### Quando arriva la prima mossa?
 
-Il giorno dopo la conferma. Appena confermi ti scrivo per darti il benvenuto e dirti come funziona.
+La mattina dopo l'iscrizione. Appena ti iscrivi ti scrivo per darti il benvenuto e dirti come funziona.
 
 ### Funziona anche su Android?
 
