@@ -47,3 +47,8 @@
 - Mittente: paolo@seapriilcuore.it
 - Interruttore spento (live: false): invio solo di prova a Paolo, nessuna email agli iscritti.
 - Prova di 'Phubbing: a Natale guarda chi hai di fronte' inviata solo a Paolo: ok
+
+## 2026-12-26 08:06 UTC · send
+- Mittente: paolo@seapriilcuore.it
+- Interruttore spento (live: false): invio solo di prova a Paolo, nessuna email agli iscritti.
+- Prova di 'Il telefono sul tavolo ci fa male? Cosa dicono gli studi' inviata solo a Paolo: ok
