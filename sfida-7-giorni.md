@@ -8,6 +8,8 @@ sitemap: false
 
 <p class="sfida-fatti">Gratis · un'email al giorno per 7 giorni · pochi minuti al giorno · iPhone e Android</p>
 
+<figure class="sfida-prima-dopo"><picture><source type="image/webp" srcset="{{ '/assets/img/sfida-prima-dopo-560.webp' | relative_url }} 560w, {{ '/assets/img/sfida-prima-dopo-1110.webp' | relative_url }} 1110w" sizes="(min-width: 600px) 440px, 90vw"><img src="{{ '/assets/img/sfida-prima-dopo-1110.jpg' | relative_url }}" alt="Due schermate di iPhone a confronto: a sinistra il telefono del giorno 0, pieno di icone colorate con i pallini rossi e migliaia di notifiche; a destra il telefono del giorno 7, con una montagna innevata come sfondo e solo quattro cartelle in basso" width="1110" height="1168" loading="eager"></picture></figure>
+
 {% include modulo-sfida.html %}
 
 ## Che cosa ricevi?
