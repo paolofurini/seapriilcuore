@@ -30,7 +30,7 @@
           </div>
         </div>
         <p class="nl-note">Le iscrizioni sono gestite con Brevo (<a href="https://www.brevo.com/it/legal/privacypolicy/" rel="nofollow noopener" target="_blank">informativa</a>). Dopo le sette email ricevi la newsletter Se Apri il Cuore, una lettera al mese.</p>
-        <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" aria-hidden="true" data-lpignore="true" data-1p-ignore data-bwignore="true" data-form-type="other">
         <input type="hidden" name="locale" value="it">
       </form>
     </div>
@@ -47,6 +47,22 @@
   window.REQUIRED_MULTISELECT_MESSAGE = 'Seleziona almeno 1 opzione';
   window.translation = { common: { selectedList: '{quantity} lista selezionata', selectedLists: '{quantity} liste selezionate', selectedOption: '{quantity} selezionato', selectedOptions: '{quantity} selezionati' } };
   var AUTOHIDE = Boolean(0);
+</script>
+<script>
+  /* Il campo nascosto serve a fermare i robot, ma il riempimento automatico del browser può compilarlo:
+     in quel caso Brevo risponde "tutto a posto" e scarta l'iscrizione. Lo svuotiamo prima dell'invio. */
+  (function () {
+    var form = document.getElementById('sib-form');
+    if (!form) return;
+    var svuota = function () {
+      var campo = form.querySelector('[name="email_address_check"]');
+      if (campo) campo.value = '';
+    };
+    window.addEventListener('submit', function (e) { if (e.target === form) svuota(); }, true);
+    window.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('#sib-form button[type="submit"]')) svuota();
+    }, true);
+  })();
 </script>
 <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
 <script>
