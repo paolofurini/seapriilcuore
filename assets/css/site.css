@@ -397,7 +397,7 @@ a.book-row-img:hover .book-row-cover img { transform: translateY(-3px); }
 .prose .g-inizio h2 { margin: 0 0 0.5em; font-size: var(--step-2); color: var(--paper); }
 .g-inizio p { margin: 0; max-width: 46ch; font-size: var(--step-1); line-height: 1.45; }
 .g-inizio p + p { margin-top: 0.8em; }
-.prose .g-inizio a { color: var(--paper); text-decoration: underline; text-underline-offset: 0.18em; }
+.guida .prose .g-inizio a { color: var(--paper); text-decoration: underline; text-underline-offset: 0.18em; }
 .g-inizio .post-img { margin: 1.6rem 0 0; }
 .g-faq { margin-top: 1rem; border-top: 1px solid var(--rule); }
 .g-faq details { border-bottom: 1px solid var(--rule); }
