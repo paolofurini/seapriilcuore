@@ -44,4 +44,4 @@ Sì, ogni email ha le istruzioni per iPhone e per Android. Su Android le voci de
 
 ### Riceverò anche altre email?
 
-Sì, ma dopo. Finita la sfida ti arriva la newsletter Se Apri il Cuore, una lettera al mese con quello che ho scritto di nuovo; se non la vuoi, ti cancelli con un clic dal link in fondo a ogni email.
+Sì, ma dopo. Finita la sfida ti arriva la newsletter Se Apri il Cuore, una lettera quando ho qualcosa di nuovo da raccontarti; se non la vuoi, ti cancelli con un clic dal link in fondo a ogni email.

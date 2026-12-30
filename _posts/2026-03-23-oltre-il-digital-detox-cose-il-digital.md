@@ -44,7 +44,9 @@ Anche questa regola ha i suoi numeri. Nel 2016 tre psicologi, Kostadin Kushlev, 
 
 Guarda la prima schermata del tuo telefono e conta quante icone colorate ti fissano: ognuna è stata progettata, nel colore, nella forma e nella posizione, per farsi toccare, mentre nel Feng Shui il vuoto non è un’assenza ma un potenziale, un respiro.
 
-Io ho fatto così: ho spostato tutto e sulla prima pagina ho lasciato solo gli strumenti che mi servono davvero (calendario, note, mappe) con un’immagine di sfondo che mi dà pace, e per aprire i social o la posta devo scorrere o cercare l’app a mano. Quell’attrito, quel secondo di ritardo, è lo spazio in cui la volontà si riprende il comando; sembra poco, ma per me ha cambiato molto. Come ho rifatto tutto il mio iPhone in una sera, mossa per mossa, l’ho raccontato in [Il mio iPhone era una slot machine]({{ '/blog/il-mio-iphone-era-una-slot-machine/' | relative_url }}).
+Io ho fatto così: ho raccolto tutto in poche cartelle, in basso, e sopra ho lasciato solo un’immagine di sfondo che mi dà pace, una montagna; per aprire i social o la posta devo aprire una cartella o cercare l’app a mano. Quell’attrito, quel secondo di ritardo, è lo spazio in cui la volontà si riprende il comando; sembra poco, ma per me ha cambiato molto. Come ho rifatto tutto il mio iPhone in una sera, mossa per mossa, l’ho raccontato in [Il mio iPhone era una slot machine]({{ '/blog/il-mio-iphone-era-una-slot-machine/' | relative_url }}).
+
+<figure class="post-img post-img-coppia"><img src="{{ '/assets/img/sfida-prima-dopo-1110.jpg' | relative_url }}" alt="Il mio iPhone prima e dopo: a sinistra icone in disordine con i pallini rossi, a destra una montagna innevata e quattro cartelle in basso" width="1110" height="1168" loading="lazy"></figure>
 
 ### 3. Respirare prima del click (raccogliersi, poi scegliere)
 

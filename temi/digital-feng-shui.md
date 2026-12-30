@@ -22,7 +22,7 @@ Il Digital Feng Shui è l'arte di armonizzare i propri dispositivi digitali perc
 
 <div class="g-regole g-wide">
   <div class="g-regola"><span class="g-num" aria-hidden="true">1</span><h3>Chiudere le porte</h3><p>Nessuna macchina ha il diritto di interromperti. Disattiva tutte le notifiche non umane, social, news, shopping, e lascia attive solo le chiamate e i messaggi di persone vere. Se un'informazione ti serve, vai tu a cercarla, quando decidi tu.</p></div>
-  <div class="g-regola"><span class="g-num" aria-hidden="true">2</span><h3>Lasciare spazio vuoto</h3><p>Sulla prima schermata del telefono tieni solo gli strumenti essenziali, calendario, note, mappe, e un'immagine che ti dia pace. Per aprire i social o la posta devi scorrere o cercare l'app: quel secondo di attrito è lo spazio in cui la volontà si riprende il comando.</p></div>
+  <div class="g-regola"><span class="g-num" aria-hidden="true">2</span><h3>Lasciare spazio vuoto</h3><p>Sulla prima schermata del telefono raccogli le app in poche cartelle, in basso, e lascia libera la parte alta con un'immagine che ti dia pace. Per aprire i social o la posta devi aprire una cartella o cercare l'app: quel secondo di attrito è lo spazio in cui la volontà si riprende il comando.</p></div>
   <div class="g-regola"><span class="g-num" aria-hidden="true">3</span><h3>Respirare prima del click</h3><p>Prima di aprire la posta o un social, fermati tre secondi. Entra con un'intenzione chiara, fai quello che devi fare ed esci, senza farti trascinare dal flusso: in quei tre secondi smetti di essere un automa e torni a essere una persona che sceglie.</p></div>
 </div>
 
@@ -41,6 +41,8 @@ Il Digital Feng Shui è l'arte di armonizzare i propri dispositivi digitali perc
 <div class="g-inizio g-wide">
 <h2>Da dove comincio?</h2>
 <p>Da una sera e una tazza di tè. Stasera spegni tutte le notifiche che non vengono da una persona: bastano pochi minuti, ed è la prima regola. Poi, quando vuoi, scegli una stanza e rimettila in ordine.</p>
+<p>Se preferisci farlo con me, un gesto al giorno, ti accompagno io per sette giorni, con un'email ogni mattina: <a href="{{ '/sfida-7-giorni/' | relative_url }}">la sfida è gratuita</a>.</p>
+<figure class="post-img post-img-coppia"><img src="{{ '/assets/img/sfida-prima-dopo-1110.jpg' | relative_url }}" alt="Il telefono al giorno 0 della sfida, pieno di icone con i pallini rossi, e al giorno 7, con una montagna innevata e quattro cartelle in basso" width="1110" height="1168" loading="lazy"></figure>
 </div>
 
 ## Domande e risposte sul Digital Feng Shui
